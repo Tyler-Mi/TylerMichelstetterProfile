@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tyler | Education</title>
-  <meta name="description" content="Tyler is a civil engineering student with hands-on experience in Civil 3D, Revit, SolidWorks, Python, and JavaScript, and an internship with the Indiana Department of Transportation.">
+  <meta name="description" content="Tyler's academic background, including civil engineering studies at Saint Louis University and a diploma from Westfield High School.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#eeeee9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0b1015" media="(prefers-color-scheme: dark)">
@@ -12,46 +12,82 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
   <link rel="stylesheet" href="../CSS_Code/GeneralStyles.css">
+  <link rel="stylesheet" href="../CSS_Code/EducationStyles.css">
 </head>
 <body>
-    <div>
-      <header class="header">
-        <div class="header__content">
-          <a href="../index.html" class="header__logo">Home</a>
-          <nav class="header__nav" aria-label="Main navigation">
-            <ul class="header__list">
-              <li class="header__item"><a href="../index.html#about" class="header__link">About</a></li>
-              <li class="header__item"><a href="../index.html#experience" class="header__link">Experience</a></li>
-              <li class="header__item"><a href="../index.html#student-involvement" class="header__link">Student Involvement</a></li>
-              <li class="header__item"><a href="../index.html#education" class="header__link header__link--active">Education</a></li>
-            </ul>
-          </nav>
-        </div>
-      </header>
-    </div>
-</body>
-<main>
-  <div class="section__head">
-    <h1 class="section__title" id="education-title">Education</h1>
+  <div class="education-page">
+    <header class="education-header">
+      <a class="education-header__link" href="../index.html">
+        <span aria-hidden="true">&larr;</span>
+        Back to portfolio
+      </a>
+      <p class="education-header__context">Tyler Michelstetter <span aria-hidden="true">/</span> Academic profile</p>
+    </header>
+
+    <main class="education-content">
+      <section class="education-intro" aria-labelledby="education-title">
+        <p class="education-intro__eyebrow">Academic background</p>
+        <h1 class="education-intro__title" id="education-title">Education</h1>
+        <p class="education-intro__summary">From Westfield High School to civil engineering studies at Saint Louis University.</p>
+      </section>
+
+      <section class="education-records" aria-label="Education history">
+        <article class="education-card">
+          <div class="education-card__topline">
+            <span class="education-card__number" aria-hidden="true">01</span>
+            <span class="education-card__kind">University</span>
+          </div>
+          <h2 class="education-card__title">Saint Louis University</h2>
+          <dl class="education-facts">
+            <div class="education-fact">
+              <dt>Degree</dt>
+              <dd>Bachelor of Science in Civil Engineering</dd>
+            </div>
+            <div class="education-fact">
+              <dt>Minor</dt>
+              <dd>Spanish</dd>
+            </div>
+            <div class="education-fact">
+              <dt>Graduation</dt>
+              <dd>May 2025</dd>
+            </div>
+            <div class="education-fact">
+              <dt>GPA</dt>
+              <dd>3.7</dd>
+            </div>
+          </dl>
+          <div class="education-program">
+            <h3 class="education-program__title">Engineering Scholars</h3>
+            <p class="education-program__detail">Admitted into the 4+1 Saint Louis University Bachelor's to Master's Program. </p>
+          </div>
+          <div class="education-program">
+            <h3 class="education-program__title">Grand Challenges Scholars Program</h3>
+            <p class="education-program__detail">A National Academy of Engineering program designed to encourage and create engineers with the necessary skills to serve and lead this nation.</p>
+        </article>
+
+        <article class="education-card">
+          <div class="education-card__topline">
+            <span class="education-card__number" aria-hidden="true">02</span>
+            <span class="education-card__kind">High school</span>
+          </div>
+          <h2 class="education-card__title">Westfield High School</h2>
+          <dl class="education-facts">
+            <div class="education-fact">
+              <dt>Degree</dt>
+              <dd>Academic Honors Diploma</dd>
+            </div>
+            <div class="education-fact">
+              <dt>GPA</dt>
+              <dd>4.22</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <footer class="education-footer">
+        <a class="education-footer__link" href="../index.html">Return to the full profile <span aria-hidden="true">&rarr;</span></a>
+      </footer>
+    </main>
   </div>
-  <section class="section" id="education" aria-labelledby="education-title">
-    <ul class="entry-list">
-      <li class="entry">
-        <h2 class="entry__title">Saint Louis University</h2>
-        <p class="entry__desc">Bachelor of Science in Civil Engineering, May 2025</p>
-        <p class="entry__desc">Minor in Spanish</p>
-        <p class="entry__desc">GPA: 3.7</p>
-        <h3 class="entry__title">Engineering Scholars</h3>
-        <p class="entry__desc">Civil Engineering Intern, Summer 2024</p></li>
-    </ul>
-  </section>
-  <section class="section" id="education" aria-labelledby="education-title">
-    <ul class="entry-list">
-      <li class="entry">
-        <h2 class="entry__title">Westfield High School</h2>
-        <p class="entry__desc">Academic Honors Diploma</p>
-        <p class="entry__desc">GPA: 4.22</p>
-      </li>
-    </ul>
-  </section>
-</main>
+</body>
+</html>
