@@ -75,17 +75,27 @@
 }
 
 .subpage-records {
-  display: grid;
-  gap: var(--space-5);
+  columns: 1;
+  column-gap: var(--space-5);
 }
 
 .subpage-card {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: var(--space-5);
+  break-inside: avoid;
   padding: var(--space-5);
   border: 1px solid var(--color-rule);
   border-top: 3px solid var(--color-accent);
   border-radius: var(--radius-md);
   background-color: var(--color-surface);
   box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 48rem) {
+  .subpage-records {
+    columns: 2;
+  }
 }
 
 .subpage-card__topline {
