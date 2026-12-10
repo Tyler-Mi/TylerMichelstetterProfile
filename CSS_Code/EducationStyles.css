@@ -1,0 +1,20 @@
+.education-page .subpage-records {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  columns: auto;
+}
+
+.education-page .subpage-card {
+  display: block;
+  width: auto;
+  margin-bottom: 0;
+  break-inside: auto;
+}
+
+@media (min-width: 48rem) {
+  .education-page .subpage-records {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}

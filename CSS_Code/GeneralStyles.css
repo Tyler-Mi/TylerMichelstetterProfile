@@ -148,10 +148,16 @@ p {
 a {
   color: var(--color-accent);
   text-underline-offset: 0.2em;
+  text-decoration: none;
 }
 
 a:hover {
   color: var(--color-accent-strong);
+}
+
+.section-link,
+.section-link:hover {
+  color: inherit;
 }
 
 /* One clear keyboard indicator everywhere: 2px accent ring, 3:1 or better on every surface. */
