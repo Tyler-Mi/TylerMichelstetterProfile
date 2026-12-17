@@ -160,6 +160,10 @@ a:hover {
   color: inherit;
 }
 
+.section-link {
+  display: block;
+}
+
 /* One clear keyboard indicator everywhere: 2px accent ring, 3:1 or better on every surface. */
 :focus-visible {
   outline: 2px solid var(--color-focus);
@@ -202,7 +206,7 @@ a:hover {
   scroll-margin-top: var(--space-6);
 }
 
-.section + .section {
+.content > * + * {
   margin-top: var(--section-gap);
 }
 
@@ -867,7 +871,7 @@ a:hover {
     padding: 16pt 0 0;
   }
 
-  .section + .section {
+  .content > * + * {
     margin-top: 16pt;
   }
 
